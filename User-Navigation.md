@@ -17,4 +17,4 @@
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
 
 
-<img src="https://user-images.githubusercontent.com/26577392/58341707-22085b80-7e4f-11e9-8d09-ac6256d7391d.png">
+<img src="https://user-images.githubusercontent.com/26577392/58341707-22085b80-7e4f-11e9-8d09-ac6256d7391d.png" width="1000">
