@@ -2,7 +2,7 @@
 
 Navigation
 
-[Home](https://github.com/ErgoTobi/IDP/wiki) </br>
-[Installation](https://github.com/ErgoTobi/IDP/wiki/Installation) </br>
-[Technical Overview](https://github.com/ErgoTobi/IDP/wiki/Technical-Overview) </br>
-[User Navigation](https://github.com/ErgoTobi/IDP/wiki/User-Navigation) </br>
+[Home](https://github.com/ErgoTobi/IDP/wiki) <br/>
+[Installation](https://github.com/ErgoTobi/IDP/wiki/Installation) <br/>
+[Technical Overview](https://github.com/ErgoTobi/IDP/wiki/Technical-Overview) <br/>
+[User Navigation](https://github.com/ErgoTobi/IDP/wiki/User-Navigation) <br/>
