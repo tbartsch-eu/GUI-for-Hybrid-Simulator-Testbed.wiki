@@ -2,10 +2,10 @@
 The following technologies are utilized:
 * Angular 7
 * node.js 11.0
-* Electron framework together with Chromium
+* Electron 3.1.8 framework together with Chromium
 * WebKit as HTML Rendering Engine 
 * MySQL 8.0
-* Sequelize as ORM
+* Sequelize 4.43 as ORM
 
 <img src="https://user-images.githubusercontent.com/26577392/58336183-8de4c700-7e43-11e9-9082-393d2189fd7c.png" width="600"> <br/>
 <br/>
