@@ -7,7 +7,8 @@ The following technologies are utilized:
 * MySQL 8.0
 * Sequelize as ORM
 
-![](https://user-images.githubusercontent.com/26577392/58336183-8de4c700-7e43-11e9-9082-393d2189fd7c.png =250x)
+![](https://user-images.githubusercontent.com/26577392/58336183-8de4c700-7e43-11e9-9082-393d2189fd7c.png | width=100)
+<img src="https://user-images.githubusercontent.com/26577392/58336183-8de4c700-7e43-11e9-9082-393d2189fd7c.png" width="48">
 
 ### Database Scheme
 
