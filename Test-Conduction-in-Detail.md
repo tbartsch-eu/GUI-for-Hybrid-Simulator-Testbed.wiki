@@ -7,7 +7,7 @@ The following describes the functional process of the GUI interacting with exter
 1. The recurring part begins as per the set runQunatity attribute. A run based on the first scenario is produced.
 1. The test enviroment starts. As soon as the S/A VM is started, SpeedDreams begins and publishes data to the MQTT server.
 1. A buffer starts that sends 200 runDetails attributes with _RunDetailBulk()_ in 1.5 seconds frequency.
-1. The fault injection happens according to the predefined time and [https://github.com/ErgoTobi/IDP/wiki/Technical-Overview/_edit#qemu-config-json](QEMU Config JSON).
+1. The fault injection happens according to the predefined time and [QEMU Config JSON](https://github.com/ErgoTobi/IDP/wiki/Technical-Overview#qemu-config-json).
 1. A timeout stops the run, checks the state and running windows get closed.
 1. The lifecylce hook _NgOnDestroy()_ ends the test and stops all subscriptions. The user is led to the Result screen.
 
