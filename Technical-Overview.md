@@ -14,7 +14,7 @@ The following technologies are utilized:
 
 |**Table**    |**Description**   |
 |---          |---|
-|settings|    |Represents certain module settings (e.g. for SpeedDreams) by the user|
+|settings     |Represents certain module settings (e.g. for SpeedDreams) by the user|
 |testsets     |Entries reference certain modules and represent a container for scenarios|
 |scenarios    |A testset contains 1:n scenarios each of which persists test configurations|
 |results      |Each start of a testset produces a result which serves as a contianer for runs|
