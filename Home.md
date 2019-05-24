@@ -22,4 +22,4 @@ The GUI was developed for the following setup but can be used platform independe
 * VDE
 * QEMU
 
-https://user-images.githubusercontent.com/26577392/58335241-6b51ae80-7e41-11e9-8364-d7a9fbb9ad31.png
+![](https://user-images.githubusercontent.com/26577392/58335241-6b51ae80-7e41-11e9-8364-d7a9fbb9ad31.png)
