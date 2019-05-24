@@ -29,7 +29,7 @@ The following technologies are utilized:
 
 ### QEMU Config JSON
 This file contains general information about the QEMU instances to be started in each test.
-* path: Location where the image files exists in the system
+* path: Absolute location where the image files exists in the system
 * qemu_args: Arguments to define the QEMU instance
 * faultInjection: Defines if the instance should be killed at migration simulation
 
