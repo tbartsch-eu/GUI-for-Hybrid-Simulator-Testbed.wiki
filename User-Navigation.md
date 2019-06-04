@@ -36,12 +36,11 @@ There are 2 possibilities to reach the result screen of a given testset pass:
 1. you just finished a pass of a testset and it switches you automatically to the result screen
 2. you want to see the results of old testset passes and navigate using the main navigation
 
-![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
-for option 2, you start in homescreen and choose "results" in the main navigation.
+for option 2, you start in homescreen and choose "results" in the main navigation:
 
-![](https://user-images.githubusercontent.com/26577392/58341698-1b79e400-7e4f-11e9-8c57-d44ffdf8ef2f.png)
+![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
 Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
-![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
+![](https://user-images.githubusercontent.com/43045750/58885213-1552f580-86e2-11e9-9a73-4044b932a289.png)
 In the result view you can switch through your scenarios as you could creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
 
 ![](https://user-images.githubusercontent.com/43045750/58885032-c311d480-86e1-11e9-9916-d292de7f7394.png)
