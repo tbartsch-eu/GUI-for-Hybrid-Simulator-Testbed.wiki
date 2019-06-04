@@ -9,7 +9,7 @@ After starting the Testing Kit you get the possibility to choose between the dif
 In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the main navigation can be found. You can [switch to the results](#see-results) of old test passes of the given testsets or see and change the settings. 
 To create your new, own testset, press the "+" Button.
 
-![](https://user-images.githubusercontent.com/26577392/58341449-84ad2780-7e4e-11e9-83b5-19adc8871643.png)
+![](https://user-images.githubusercontent.com/43045750/58885639-de311400-86e2-11e9-83a4-0a228407163d.png)
 You reach a new screen where you can edit your own Testset. Every testset consists of different scenarios to enable the possibility to test different parameters in one and the same test pass. On the top right you have the buttons to add as more scenarios you want to to your testset and save. Having more scenarios than one, you get different tabs you can switch. In the content area you can define the scenario you are located. 
 On the left side you have to define some details of the scenario:
 
