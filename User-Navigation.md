@@ -61,3 +61,4 @@ A popup occurs in which you can set different settings:
 ## Overview
 
 In this diagram you get an short overview what navigation is possible between the different screens:
+![](https://user-images.githubusercontent.com/43045750/58885896-497ae600-86e3-11e9-9f0e-06c250d41e7b.png)
