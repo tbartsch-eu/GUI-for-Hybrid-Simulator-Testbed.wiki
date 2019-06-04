@@ -13,7 +13,13 @@ To create your new, own testset, press the "+" Button.
 You reach a new screen where you can edit your own Testset. Every testset consists of different scenarios to enable the possibility to test different parameters in one and the same test pass. On the top right you have the buttons to add as more scenarios you want to to your testset and save. Having more scenarios than one, you get different tabs you can switch. In the content area you can define the scenario you are located. 
 On the left side you have to define some details of the scenario:
 
-*name: choose a unique name for your scenario
+* name: choose a unique name for your scenario
+* fault injection time: the time when your ECU shall have the fall out
+* config file: choose your own edited config file where you set QUEMU params, image path, kill switch boolean
+
+In the center you can choose the track you want to use (In SpeedDreams: kia4sm, Speedways, Grand Prix Circuit). On the right you set the mode you want to test (only ACC is functioning at the moment). 
+
+You have to define all these settings for each scenario, otherwise you cannot save. The case you forgot something the application will remind you to set these params. When everything is defined, save your testset and you get back to the homescreen. Your created testset you can find now in the list of testsets on the left.
 ![](https://user-images.githubusercontent.com/26577392/58341676-10bf4f00-7e4f-11e9-878b-6ef80a863cdc.png)
 
 
