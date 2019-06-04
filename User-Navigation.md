@@ -26,7 +26,7 @@ You have to define all these settings for each scenario, otherwise you cannot sa
 
 ## Start your Testset
 ![](https://user-images.githubusercontent.com/43045750/58885772-10db0c80-86e3-11e9-9d2c-52fb4e7ce226.png)
-All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen. If you did not fill in your PC-admin-password in the [settings](#settings), you will be asked for it before the test can start.
+All testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen. If you did not fill in your PC-admin-password in the [settings](#settings), you will be asked for it before the test can start.
 
 ![](https://user-images.githubusercontent.com/43045750/58885402-695dda00-86e2-11e9-91e9-aa403c569038.png)
 The running screen shall give you an overview about the state of your currently running scenario. You will see each run of scenario, if it is passed or not and live logs. On the right you have an overview diagram where you can see how many tests passed or failed in the scenario. On top you can see the estimated time and get the possibility to stop your tests before all runs are finished. Once the test stopped automatically or manually by pressing the "Stop" Button, the screen will switch to the results of your test pass.
