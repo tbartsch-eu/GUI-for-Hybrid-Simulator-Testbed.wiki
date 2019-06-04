@@ -41,7 +41,7 @@ for option 2, you start in homescreen and choose "results" in the main navigatio
 ![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
 Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
 ![](https://user-images.githubusercontent.com/43045750/58885213-1552f580-86e2-11e9-9a73-4044b932a289.png)
-In the result view you can switch through your scenarios by tabs as you could creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
+In the result view you can switch through your scenarios by tabs as you could when creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
 
 ![](https://user-images.githubusercontent.com/43045750/58885032-c311d480-86e1-11e9-9916-d292de7f7394.png)
 
