@@ -26,7 +26,7 @@ You have to define all these settings for each scenario, otherwise you cannot sa
 
 ## Start your Testset
 ![](https://user-images.githubusercontent.com/26577392/58341683-13ba3f80-7e4f-11e9-963e-c5d1d7a680ce.png)
-All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen.
+All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen. If you did not fill in your PC-admin-password in the [settings](#settings), you will be asked for it before the test can start.
 
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
 The running screen shall give you an overview about the state of your currently running scenario. You will see each run of scenario, if it is passed or not and live logs. On the right you have an overview diagram where you can see how many tests passed or failed in the scenario. On top you can see the estimated time and get the possibility to stop your tests before all runs are finished. Once the test stopped automatically or manually by pressing the "Stop" Button, the screen will switch to the results of your test pass.
@@ -40,11 +40,21 @@ There are 2 possibilities to reach the result screen of a given testset pass:
 for option 2, you start in homescreen and choose "results" in the main navigation.
 
 ![](https://user-images.githubusercontent.com/26577392/58341698-1b79e400-7e4f-11e9-8c57-d44ffdf8ef2f.png)
-
 Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
-
 In the result view you can switch through your scenarios as you could creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
 
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
 
+## Settings
+
+To the settings you can navigate as well through the main navigation on home screen.
+
+A popup occurs in which you can set different settings:
+* you can check the box if you do not want to see the SpeedDreams Simulation window while the test is running
+* you can delete your entries in your database (be careful on that!)
+* you can fill in your PC-Admin-password here. This is needed for starting all the entities of the testbed. If you do not fill in your password in the settings, you will be asked for it when starting your test.
+
+##Overview
+
+In this diagram you get an short overview what navigation is possible between the different screens:
