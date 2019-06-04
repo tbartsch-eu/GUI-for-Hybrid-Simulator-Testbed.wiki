@@ -25,7 +25,7 @@ You have to define all these settings for each scenario, otherwise you cannot sa
 
 
 ## Start your Testset
-![](https://user-images.githubusercontent.com/26577392/58341683-13ba3f80-7e4f-11e9-963e-c5d1d7a680ce.png)
+![](https://user-images.githubusercontent.com/43045750/58885772-10db0c80-86e3-11e9-9d2c-52fb4e7ce226.png)
 All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen. If you did not fill in your PC-admin-password in the [settings](#settings), you will be asked for it before the test can start.
 
 ![](https://user-images.githubusercontent.com/43045750/58885402-695dda00-86e2-11e9-91e9-aa403c569038.png)
