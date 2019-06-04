@@ -50,6 +50,7 @@ In the result view you can switch through your scenarios as you could creating t
 ## Settings
 
 To the settings you can navigate as well through the main navigation on home screen.
+![](https://user-images.githubusercontent.com/43045750/58884497-d83a3380-86e0-11e9-9f5d-c367c3e03a7f.png)
 
 A popup occurs in which you can set different settings:
 * you can check the box if you do not want to see the SpeedDreams Simulation window while the test is running
