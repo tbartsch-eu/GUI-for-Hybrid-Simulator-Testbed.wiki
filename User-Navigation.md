@@ -32,20 +32,19 @@ All Testsets in homescreen are ready to start. You have only to choose one (mayb
 The running screen shall give you an overview about the state of your currently running scenario. You will see each run of scenario, if it is passed or not and live logs. On the right you have an overview diagram where you can see how many tests passed or failed in the scenario. On top you can see the estimated time and get the possibility to stop your tests before all runs are finished. Once the test stopped automatically or manually by pressing the "Stop" Button, the screen will switch to the results of your test pass.
 
 ## See results
-![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
-
-![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 There are 2 possibilities to reach the result screen of a given testset pass:
 1. you just finished a pass of a testset and it switches you automatically to the result screen
 2. you want to see the results of old testset passes and navigate using the main navigation
+
 ![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
-for option 2, you start in homescreen and choose "results" in the main navigation
+for option 2, you start in homescreen and choose "results" in the main navigation.
+
 ![](https://user-images.githubusercontent.com/26577392/58341698-1b79e400-7e4f-11e9-8c57-d44ffdf8ef2f.png)
+
 Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 
+In the result view you can switch through your scenarios as you could creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
 
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
 
-
-<img src="https://user-images.githubusercontent.com/26577392/58341707-22085b80-7e4f-11e9-8d09-ac6256d7391d.png" width="1000">
