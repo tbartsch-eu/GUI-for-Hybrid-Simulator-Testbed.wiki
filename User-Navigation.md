@@ -36,14 +36,13 @@ The running screen shall give you an overview about the state of your currently 
 
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 There are 2 possibilities to reach the result screen of a given testset pass:
-[bla](#anchors-in-markdown)
 1. you just finished a pass of a testset and it switches you automatically to the result screen
 2. you want to see the results of old testset passes and navigate using the main navigation
-
-for option 2, you start in homescreen and choose "results" in the main navigation:
 ![](https://user-images.githubusercontent.com/43045750/58882880-9a87db80-86dd-11e9-9292-5edb984811f7.png)
-Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
+for option 2, you start in homescreen and choose "results" in the main navigation
 ![](https://user-images.githubusercontent.com/26577392/58341698-1b79e400-7e4f-11e9-8c57-d44ffdf8ef2f.png)
+Doing that you get a list of all finished test passes and you can sort them as you wish. If you want a specific result, you can search for it as well. As you found your result just click on it and you will reach the chosen result view.
+![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 
 
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
