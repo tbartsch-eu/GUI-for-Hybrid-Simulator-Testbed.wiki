@@ -18,7 +18,7 @@ On the left side you have to define some details of the scenario:
 * number of runs: How many times shall this scenario be carried out
 * config file: choose your own edited config file where you set QUEMU params, image path, kill switch boolean
 
-In the center you can choose the track you want to use (In SpeedDreams: kia4sm, Speedways, Grand Prix Circuit). On the right you set the mode you want to test (only ACC is functioning at the moment). 
+In the center you can choose the track you want to use (In SpeedDreams: kia4sm, Speedways, Grand Prix Circuit). On the right you set the mode you want to test (only ACC works at the moment). 
 
 ![](https://user-images.githubusercontent.com/43045750/58884320-724dac00-86e0-11e9-9342-f34bde15b763.png)
 You have to define all these settings for each scenario, otherwise you cannot save. The case you forgot something the application will remind you to set these params. When everything is defined, save your testset and you get back to the homescreen. Your created testset you can find now in the list of testsets on the left.
