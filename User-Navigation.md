@@ -44,7 +44,7 @@ Doing that you get a list of all finished test passes and you can sort them as y
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 In the result view you can switch through your scenarios as you could creating them. on the left side you can see all the runs of one scenario, the color signaling if a test passed or failed. On the right there is a diagram of the given runs with different params. These are modular and can be changed, as well as it can be added more diagrams. On the top right you can export the settings of your testset and all the raw results in .csv format. This can be helpful if you want to work with your data further.
 
-![](https://user-images.githubusercontent.com/43045750/58884416-aaed8580-86e0-11e9-9ef9-b6db7fc9f827.png)
+![](https://user-images.githubusercontent.com/43045750/58885032-c311d480-86e1-11e9-9916-d292de7f7394.png)
 
 
 ## Settings
