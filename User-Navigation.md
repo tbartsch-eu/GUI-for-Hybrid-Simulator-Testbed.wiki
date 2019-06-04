@@ -6,7 +6,7 @@ After starting the Testing Kit you get the possibility to choose between the dif
 
 ## Create your New Testset
 
-In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the general navigation can be found. You can switch to the results of old test passes of the given testsets or see and change the settings. 
+In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the main navigation can be found. You can [switch to the results](#see-results) of old test passes of the given testsets or see and change the settings. 
 To create your new, own testset, press the "+" Button.
 
 ![](https://user-images.githubusercontent.com/26577392/58341449-84ad2780-7e4e-11e9-83b5-19adc8871643.png)
@@ -29,11 +29,16 @@ You have to define all these settings for each scenario, otherwise you cannot sa
 All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen.
 
 ![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
-The running screen shall give you an overview about the state of your currently running scenario. You will see each run of scenario, if it is passed or not and live logs. On the right you have an overview diagram where you can see how many tests passed or failed in the scenario. On top you can see the estimated time and get the possibility to stop your tests before all runs are finished.
+The running screen shall give you an overview about the state of your currently running scenario. You will see each run of scenario, if it is passed or not and live logs. On the right you have an overview diagram where you can see how many tests passed or failed in the scenario. On top you can see the estimated time and get the possibility to stop your tests before all runs are finished. Once the test stopped automatically or manually by pressing the "Stop" Button, the screen will switch to the results of your test pass.
 
+## See results
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
+There are 2 possibilities to reach the result screen of a given testset pass:
 [bla](#anchors-in-markdown)
+1. you just finished a pass of a testset and it switches you automatically to the result screen
+2. you want to see the results of old testset passes and navigate using the main navigation
 
+for option 2, you start in homescreen and choose "results" in the main navigation:
 ![](https://user-images.githubusercontent.com/26577392/58341698-1b79e400-7e4f-11e9-8c57-d44ffdf8ef2f.png)
 
 
