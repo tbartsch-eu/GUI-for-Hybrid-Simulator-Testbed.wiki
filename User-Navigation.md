@@ -20,7 +20,7 @@ On the left side you have to define some details of the scenario:
 
 In the center you can choose the track you want to use (In SpeedDreams: kia4sm, Speedways, Grand Prix Circuit). On the right you set the mode you want to test (only ACC is functioning at the moment). 
 
-![](https://user-images.githubusercontent.com/26577392/58341676-10bf4f00-7e4f-11e9-878b-6ef80a863cdc.png)
+![](https://user-images.githubusercontent.com/43045750/58884320-724dac00-86e0-11e9-9342-f34bde15b763.png)
 You have to define all these settings for each scenario, otherwise you cannot save. The case you forgot something the application will remind you to set these params. When everything is defined, save your testset and you get back to the homescreen. Your created testset you can find now in the list of testsets on the left.
 
 
