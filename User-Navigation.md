@@ -25,8 +25,10 @@ You have to define all these settings for each scenario, otherwise you cannot sa
 
 ## Start your Testset
 ![](https://user-images.githubusercontent.com/26577392/58341683-13ba3f80-7e4f-11e9-963e-c5d1d7a680ce.png)
+
 All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen.
-![](https://user-images.githubusercontent.com/26577392/58341689-16b53000-7e4f-11e9-9464-753d07ca5c07.png)
+
+![](https://user-images.githubusercontent.com/26577392/58341703-1fa60180-7e4f-11e9-8fe9-cc16eb5d116c.png)
 
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
 
