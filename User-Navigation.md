@@ -6,7 +6,7 @@ After starting the Testing Kit you get the possibility to choose between the dif
 
 ## Create your New Testset
 
-In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the main navigation can be found. You can [switch to the results](#see-results) of old test passes of the given testsets or see and change the settings. 
+In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the main navigation can be found. You can [switch to the results](#see-results) of old test passes of the given testsets or see and change the [settings](#settings). 
 To create your new, own testset, press the "+" Button.
 
 ![](https://user-images.githubusercontent.com/43045750/58885639-de311400-86e2-11e9-83a4-0a228407163d.png)
