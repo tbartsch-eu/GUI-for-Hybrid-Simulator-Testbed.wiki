@@ -4,7 +4,7 @@ After starting the Testing Kit you get the possibility to choose between the dif
 ![](https://user-images.githubusercontent.com/43045750/58876359-242fad00-86ce-11e9-950d-5de5546a26e3.png)
 
 
-## Create New Testset
+## Create your New Testset
 
 In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the general navigation can be found. You can switch to the results of old test passes of the given testsets or see and change the settings. 
 To create your new, own testset, press the "+" Button.
@@ -23,9 +23,9 @@ In the center you can choose the track you want to use (In SpeedDreams: kia4sm, 
 You have to define all these settings for each scenario, otherwise you cannot save. The case you forgot something the application will remind you to set these params. When everything is defined, save your testset and you get back to the homescreen. Your created testset you can find now in the list of testsets on the left.
 
 
-## Start testset
+## Start your Testset
 ![](https://user-images.githubusercontent.com/26577392/58341683-13ba3f80-7e4f-11e9-963e-c5d1d7a680ce.png)
-
+All Testsets in homescreen are ready to start. You have only to choose one (maybe your just created one) and press the "Start" Button on the top right. The test will start immediately and you will be transferred to the running screen.
 ![](https://user-images.githubusercontent.com/26577392/58341689-16b53000-7e4f-11e9-9464-753d07ca5c07.png)
 
 ![](https://user-images.githubusercontent.com/26577392/58341695-19b02080-7e4f-11e9-9eaa-8d28191abcd4.png)
