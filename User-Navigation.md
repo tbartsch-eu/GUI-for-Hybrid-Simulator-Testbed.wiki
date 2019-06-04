@@ -1,4 +1,5 @@
-### Start 
+## Start 
+After starting the Testing Kit you get the possibility to choose between the different Testing Kits you implemented. If you only installed the given Testing Kit, you can only choose the SpeedDreams Testing Kit, the other options still do not have any functions behind.
 ![](https://user-images.githubusercontent.com/43045750/58876359-242fad00-86ce-11e9-950d-5de5546a26e3.png)
 ![](https://user-images.githubusercontent.com/26577392/58341449-84ad2780-7e4e-11e9-83b5-19adc8871643.png)
 
