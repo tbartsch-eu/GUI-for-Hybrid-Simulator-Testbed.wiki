@@ -10,7 +10,7 @@ In the home screen of the application you can see all already created testsets o
 To create your new, own testset, press the "+" Button.
 
 ![](https://user-images.githubusercontent.com/43045750/58885639-de311400-86e2-11e9-83a4-0a228407163d.png)
-You reach a new screen where you can edit your own Testset. Every testset consists of different scenarios to enable the possibility to test different parameters in one and the same test pass. On the top right you have the buttons to add as more scenarios you want to to your testset and save. Having more scenarios than one, you get different tabs you can switch. In the content area you can define the scenario you are located. 
+You reach a new screen where you can edit your own testset. Every testset consists of different scenarios to enable the possibility to test different parameters in one and the same test pass. On the top right you have the buttons to add as more scenarios you want to to your testset and save. Having more scenarios than one, you get different tabs you can switch. In the content area you can define the scenario you are located. 
 On the left side you have to define some details of the scenario:
 
 * name: choose a unique name for your scenario
