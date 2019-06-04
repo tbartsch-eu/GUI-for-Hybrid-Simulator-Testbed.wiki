@@ -2,12 +2,16 @@
 After starting the Testing Kit you get the possibility to choose between the different Testing Kits you implemented. If you only installed the given Testing Kit, you can only choose the SpeedDreams Testing Kit, the other options still do not have any functions behind.
 
 ![](https://user-images.githubusercontent.com/43045750/58876359-242fad00-86ce-11e9-950d-5de5546a26e3.png)
-![](https://user-images.githubusercontent.com/26577392/58341449-84ad2780-7e4e-11e9-83b5-19adc8871643.png)
+
 
 ## Create New Testset
 
-In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either 
+In the home screen of the application you can see all already created testsets on the left side. Clicking on them you can get more detailed information. You can use the buttons on the top right to either delete a testset or start it directly. On the top of the page the general navigation can be found. You can switch to the results of old test passes of the given testsets or see and change the settings. 
+To create your new, own testset, press the "+" Button.
 
+![](https://user-images.githubusercontent.com/26577392/58341449-84ad2780-7e4e-11e9-83b5-19adc8871643.png)
+
+You reach a new screen where you can edit your own Testset. Every testset consists of different scenarios to enable the possibility to test different parameters in one and the same test pass.
 ![](https://user-images.githubusercontent.com/26577392/58341676-10bf4f00-7e4f-11e9-878b-6ef80a863cdc.png)
 
 
