@@ -6,6 +6,6 @@ Navigation
 [Installation](https://github.com/ErgoTobi/IDP/wiki/Installation) <br/>
 [User Navigation](https://github.com/ErgoTobi/IDP/wiki/User-Navigation) <br/>
 [Technical Overview](https://github.com/ErgoTobi/IDP/wiki/Technical-Overview) <br/>
-[Test Conduction in Detail](https://github.com/ErgoTobi/IDP/wiki/Test-Conduction-in-Detail)
+[Test Conduction in Detail](https://github.com/ErgoTobi/IDP/wiki/Test-Conduction-in-Detail) <br/>
 [Library Problems incl. Workarounds](https://github.com/ErgoTobi/IDP/wiki/Library-Problems-incl.-Workarounds)
 
